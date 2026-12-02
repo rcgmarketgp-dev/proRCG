@@ -1,0 +1,6 @@
+{
+  "name": "دستگاه‌یار",
+  "description": "مدیریت پیشرفته دستگاه‌ها، تولید کپشن، تصاویر و اشتراک‌گذاری",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
